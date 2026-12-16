@@ -1,0 +1,11 @@
+model,type,max_product_mm,max_product_height_mm,max_product_weight_t,power_kw,hopper_m3,cycle_min,output
+ORU VIBROCAST 1000,vibroforming machine,1500 x 1500,1050,2.0,20,0.8,3-10,immediate demoulding
+ORU VIBROCAST 2000,vibroforming machine,2000 x 2000,1350,3.6,30,2.0,3-10,immediate demoulding
+ORU VIBROCAST 3000,vibroforming machine,3000 x 2200,1350,3.6,30,2.0,3-10,immediate demoulding
+ORU VIBROCAST 4000,vibroforming machine,4000 x 2200,1350,3.6,30,2.5,3-10,immediate demoulding
+ORU DNK 80,mobile batching plant,,,,,,,80 m3/h
+ORU DNK 100,mobile batching plant,,,,,,,100 m3/h
+ORU DNK 120,mobile batching plant,,,,,,,120 m3/h
+ORU DNK 130,mobile batching plant,,,,,,,130 m3/h
+ORU MS,planetary mixer,,,,,,,stiff and dry mixes
+ORU MD,twin shaft mixer,,,,,,,2000-3350 litres
