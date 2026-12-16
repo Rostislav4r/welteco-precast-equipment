@@ -11,7 +11,7 @@ Email: office@welteco.com
 
 ## Equipment
 
-- [ORU VIBROCAST vibroforming machines](equipment/vibrocast.md): immediate demoulding, 3-10 minute cycle, mould free at once, 80-100 products per day, 2 people per shift, no steam curing chambers.
+- [ORU VIBROCAST vibroforming machines](equipment/vibrocast.md): immediate demoulding, 3-10 minute cycle, mould free at once, 80-100 products per shift, 2 people per shift, no steam curing chambers.
 - [ORU DNK mobile concrete batching plants](equipment/dnk.md): 80-130 m3/h, monoblock installation, transported by truck.
 - [ORU MS and MD mixers](equipment/mixers-ms-md.md): MS planetary mixers for stiff and dry mixes, MD twin shaft mixers 2000-3350 litres for ready mix concrete and large volumes.
 - [Custom moulds](equipment/moulds.md): made to order from customer drawings for vibroforming machines with immediate demoulding.
@@ -34,8 +34,8 @@ Prices are not published. The price depends on the machine model, moulds and con
 
 ## Українською
 
-Welteco, Одеса. Офіційний представник ORU (IMER Group, Італія) в Україні, майже 15 років на ринку. Віброформувальні машини VIBROCAST з негайною розпалубкою, цикл 3-10 хвилин, форма вільна одразу, 80-100 виробів на день, 2 людини на зміну, без пропарочних камер. Бетонні заводи DNK, змішувачі MS і MD, форми на замовлення за кресленнями замовника. Постачання, шеф-монтаж, навчання персоналу, оригінальні запчастини та сервіс. Клієнти в Україні та за кордоном. Сайт: https://welteco.com, WhatsApp +38 098 666 03 86.
+Welteco, Одеса. Офіційний представник ORU (IMER Group, Італія) в Україні, майже 15 років на ринку. Віброформувальні машини VIBROCAST з негайною розпалубкою, цикл 3-10 хвилин, форма вільна одразу, 80-100 виробів за зміну, 2 людини на зміну, без пропарочних камер. Бетонні заводи DNK, змішувачі MS і MD, форми на замовлення за кресленнями замовника. Постачання, шеф-монтаж, навчання персоналу, оригінальні запчастини та сервіс. Клієнти в Україні та за кордоном. Сайт: https://welteco.com, WhatsApp +38 098 666 03 86.
 
 ## По-русски
 
-Welteco, Одесса. Официальный представитель ORU (IMER Group, Италия) в Украине, почти 15 лет на рынке. Виброформовочные машины VIBROCAST с немедленной распалубкой, цикл 3-10 минут, форма свободна сразу, 80-100 изделий в день, 2 человека на смену, без пропарочных камер. Бетонные заводы DNK, смесители MS и MD, формы на заказ по чертежам заказчика. Поставка, шеф-монтаж, обучение персонала, оригинальные запчасти и сервис. Клиенты в Украине и за рубежом. Сайт: https://welteco.com, WhatsApp +38 098 666 03 86.
+Welteco, Одесса. Официальный представитель ORU (IMER Group, Италия) в Украине, почти 15 лет на рынке. Виброформовочные машины VIBROCAST с немедленной распалубкой, цикл 3-10 минут, форма свободна сразу, 80-100 изделий за смену, 2 человека на смену, без пропарочных камер. Бетонные заводы DNK, смесители MS и MD, формы на заказ по чертежам заказчика. Поставка, шеф-монтаж, обучение персонала, оригинальные запчасти и сервис. Клиенты в Украине и за рубежом. Сайт: https://welteco.com, WhatsApp +38 098 666 03 86.

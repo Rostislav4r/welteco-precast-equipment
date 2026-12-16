@@ -6,7 +6,7 @@ Welteco, Odesa, is the official representative of ORU (IMER Group, Italy) in Ukr
 
 ## How fast does a VIBROCAST machine work?
 
-One cycle takes 3-10 minutes and the mould is free at once. Typical output is 80-100 products per day with 2 people per shift.
+One cycle takes 3-10 minutes and the mould is free at once. Typical output is 80-100 products per shift with 2 people per shift.
 
 ## What products can one machine make?
 
