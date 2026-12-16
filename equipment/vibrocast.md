@@ -2,7 +2,7 @@
 
 ORU VIBROCAST is a self-propelled vibroforming machine with immediate demoulding for precast concrete products. The machine compacts a stiff, semi-dry concrete mix by vibration inside the mould and removes the mould at once. The product stays on the flat floor of the shop and gains strength there, while the machine moves to the next place with the same mould. One cycle takes 3-10 minutes, so one mould produces dozens of products per shift instead of one product per day in wet casting.
 
-Typical output is 80-100 products per day with 2 people per shift: the machine operator and the forklift driver who feeds concrete into the hopper. A third helper is often added for reinforcement, mould cleaning and finished products. No steam curing chambers are required. In winter a light heated hangar is enough.
+Typical output is 80-100 products per shift with 2 people per shift: the machine operator and the forklift driver who feeds concrete into the hopper. A third helper is often added for reinforcement, mould cleaning and finished products. No steam curing chambers are required. In winter a light heated hangar is enough.
 
 Products: male-female well rings, cones and bottoms, trays and channels, road and airfield slabs, lego blocks, FBS foundation blocks, curbs, retaining wall elements and products made to customer drawings. Moulds are made to order, so the list is not a limit.
 
